@@ -1,4 +1,3 @@
-
 # Task 2: Quarterly User Access Review
 
 Review date: 30 November 2026
@@ -7,9 +6,18 @@ Review date: 30 November 2026
 
 | Person | System | Problem | What to do |
 |---|---|---|---|
-| [name (ID)] | [system] | Left on [date], account still on | Disable within 1 working day |
-| [name (ID)] | [system] | Contract ended [date], account still on | Disable within 1 working day and tell the sponsor |
-| [name (ID)] | [system] | Left on [date], used on [date, time IST] | Escalate today. Disable all accounts, keep all logs, do not contact the person |
+| Aarti Deshpande (GCL-0181) | directory | Left the company on 2026-11-14, account still on. Used after that: 21 Nov 2026 22:11:07 IST | Escalate to the security lead today. Disable all accounts, keep all logs, do not contact the person |
+| Aarti Deshpande (GCL-0181) | vpn | Left the company on 2026-11-14, account still on. Used after that: 15 Nov 2026 00:35:33; 21 Nov 2026 22:10:12 IST | Escalate to the security lead today. Disable all accounts, keep all logs, do not contact the person |
+| Ashwini Ghorpade (GCL-0138) | booking_console | Left the company on 2026-10-31, account still on. Used after that: 02 Nov 2026 10:12:00 IST | Escalate to the security lead today. Disable all accounts, keep all logs, do not contact the person |
+| Harshad Shaikh (GCL-0182) | directory | Left the company on 2026-10-16, account still on | Disable within 1 working day |
+| Harshad Shaikh (GCL-0182) | finance | Left the company on 2026-10-16, account still on | Disable within 1 working day |
+| Harshad Shaikh (GCL-0182) | vpn | Left the company on 2026-10-16, account still on | Disable within 1 working day |
+| Kailas Sawant (CTR-12) | vpn | Contract ended on 2026-11-15, account still on | Disable within 1 working day and tell the sponsor |
+| Madhuri Gavade (GCL-0037) | vpn | Left the company on 2026-09-30, account still on | Disable within 1 working day |
+| Nikhil Ghorpade (GCL-0028) | booking_console | Left the company on 2026-08-14, account still on | Disable within 1 working day |
+| Pallavi Hiremath (GCL-0049) | booking_console | Left the company on 2026-10-30, account still on | Disable within 1 working day |
+| Seema Pujari (CTR-04) | directory | Contract ended on 2026-10-31, account still on | Disable within 1 working day and tell the sponsor |
+| Seema Pujari (CTR-04) | booking_console | Contract ended on 2026-10-31, account still on | Disable within 1 working day and tell the sponsor |
 
 ## Message to the IT team
 
@@ -44,4 +52,9 @@ Kalla Kushwanth
 
 ## Also noticed
 
-[accounts with no matching person]
+These accounts are switched on, but I could not match them to any person. They need an owner, or should be disabled within 1 working day:
+
+- directory: test.booking
+- booking_console: training01@ghatpath.example
+- finance: GCL0999
+- vpn: r.kulkarni
